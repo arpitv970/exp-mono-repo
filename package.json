@@ -1,0 +1,12 @@
+{
+  "name": "test-mono-repo-bun",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
