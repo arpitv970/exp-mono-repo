@@ -4,6 +4,6 @@
   "private": true,
   "workspaces": ["apps/*"],
   "scripts": {
-    "web": "bun --filter web-router"
+    "web": "bun --filter web"
   }
 }

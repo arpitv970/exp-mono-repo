@@ -1,18 +1,23 @@
 {
-  "projectName": "web-router",
+  "projectName": "web",
   "mode": "file-router",
   "typescript": true,
   "packageManager": "bun",
-  "includeExamples": false,
+  "includeExamples": true,
   "tailwind": true,
   "addOnOptions": {},
   "envVarValues": {},
   "git": false,
   "install": true,
-  "routerOnly": true,
+  "routerOnly": false,
   "version": 1,
   "framework": "react",
   "chosenAddOns": [
-    "biome"
+    "biome",
+    "cloudflare",
+    "compiler",
+    "tanstack-query",
+    "store",
+    "shadcn"
   ]
 }
